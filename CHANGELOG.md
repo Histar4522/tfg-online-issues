@@ -26,7 +26,6 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 - **Server Chat date dividers & compact notices**: Added centered day-change date indicators and collapsible join/leave summaries with **Expand** / **Fold** anchors in Minimized mode.
 
 ### Changed
-- **Entitlements marked as Beta**: Added a **Beta** badge to **Entitlements** in the sidebar, Entitlements page, and Admin Console.
 - **Server Chat formatting**: Adopted 24-hour timestamps, removed the web-origin badge and username hover tooltips, and separated `<Server>` console messages into user-style grey rows.
 - **Page loading transitions**: Replaced rectangular loading skeletons with smooth fade-out transitions, a brief grace period, a delayed centered activity spinner, and full-page fade-in.
 
