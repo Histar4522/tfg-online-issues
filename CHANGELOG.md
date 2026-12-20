@@ -2,6 +2,20 @@
 
 All notable user-facing changes to **TFG Online** are documented in this file.
 
+## 2026-12-20
+
+### Added
+- **Fine-grained transport layer toggles**: Split the map transport layer into separate **Roadways** (Highway, Avenue, Road, Path, Iceway), **Railways**, **Waterways**, and **Airways** switches, and added `Avenue` as a first-class road class.
+- **POI merging & sub-points**: Automatically merges same-name **Train Station**, **Airport**, and **Place** POIs within 512 blocks, using `[Attribute]` brackets for sub-points, showing only attribute names on sub-point markers, hiding duplicate main nodes, and adding **Parent** / **Sub-points** navigation in the Inspector.
+
+### Changed
+- **Apple Maps–inspired road design**: Updated road colors and borders (Path `#fefefe`, Road/Avenue `#d3d5d5`, Highway `#b1b3b8`, softer light-blue Iceway `#c8dce8`, higher-contrast grey/off-white Rail, darker marine Waterway `#132c54`, and unchanged Airway) with 40% darker borders and increased border thickness.
+- **Road labels**: Switched road labels to uppercase with lighter weight (`400`), wider letter spacing, and reduced label density for a cleaner map view.
+- **Default map layers & chat notices**: Updated default map layers (Topographic Background, Custom R2 Tiles, Roadways, Railways, Place Labels, and Official POIs on; Chunk Grid, Territories, Waterways, Airways, and Member Pins off) and set **Server notices** to default to **Minimized**.
+
+### Fixed
+- **Mobile/vertical map drawers**: Fixed an issue where opening drawers, sheets, or dialogs on the map page in a vertical viewport froze the site by restoring pointer events on open modal overlays.
+
 ## 2026-12-18
 
 ### Added
