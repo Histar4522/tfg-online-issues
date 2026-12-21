@@ -5,7 +5,7 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 ## 2026-12-21
 
 ### Added
-- **Universal Fine Search**: Added a **Fine Search** button next to table search bars that opens a Liquid Glass filter popover with multi-select faceted categories, boolean toggles, numeric min/max ranges, date ranges, and dismissible active filter chips.
+- **Universal Fine Search**: Added a **Fine Search** button next to table search bars that opens a Glisse Liquid Glass modal with live-applied multi-select faceted categories, boolean toggles, numeric min/max ranges, date ranges, and dismissible active filter chips.
 
 ### Changed
 - **Unified Explorer-style data tables**: Replaced all list views across **Land Registry**, **Transfers**, **Entitlements**, **Audit History**, and **Admin Console** (Users, R2 Tiles, Shared Pins, Terrain Regions, Sync Runs, and Entitlement Management) with a shared high-performance data table.
