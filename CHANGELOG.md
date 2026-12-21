@@ -5,10 +5,14 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 ## 2026-12-21
 
 ### Added
+- **Composable Entitlement Bundles & Entries**: Redesigned entitlements around reusable **Entries** (`command` or `none` marker/badge types) composed into **Bundles** with ordered slots (including duplicate entries), custom default state, and player-assigned **Bundle Instances**.
+- **Declarative Player Display Widgets**: Added live quota percentage bars and sliding-window renewal countdowns to the **Entitlements** page and API, powered by bundle display scripts with cached snapshot fallback.
+- **Structured Denial Feedback**: Players now receive clear, formatted denial reasons in Minecraft chat (such as remaining cooldown or quota exhaustion notices) when an entitlement bundle denies an action.
 - **World Map right-click context menu**: Right-clicking (or long-pressing on touch) anywhere on the World Map opens a Glisse Liquid Glass context menu with **Drop personal pin here**, **Copy coordinates**, **Measure distance from here**, **Zoom in here**, and **Center map here**.
 - **Universal Fine Search**: Added a **Fine Search** button next to table search bars that opens a Glisse Liquid Glass modal with live-applied multi-select faceted categories, boolean toggles, numeric min/max ranges, date ranges, and dismissible active filter chips.
 
 ### Changed
+- **Entitlement Admin Console & Protocol v4**: Updated the Admin Console with **Entries**, **Bundles**, and **Instances** tabs, TypeScript `EntitlementBundleHandler` authoring, and bumped the encrypted helper sync protocol to **v4**.
 - **Deeper World Map zoom**: Increased the maximum map zoom level for closer block-level inspection while keeping pixelated terrain tiles crisp.
 - **Unified Explorer-style data tables**: Replaced all list views across **Land Registry**, **Transfers**, **Entitlements**, **Audit History**, and **Admin Console** (Users, R2 Tiles, Shared Pins, Terrain Regions, Sync Runs, and Entitlement Management) with a shared high-performance data table.
 - **Sorting, search, filtering & pagination**: Added single-column type-aware sorting, global search across display fields, and consistent pagination across every table.
