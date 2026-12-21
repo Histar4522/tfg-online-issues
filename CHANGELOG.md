@@ -4,10 +4,15 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 
 ## 2026-12-21
 
+### Added
+- **Universal Fine Search**: Added a **Fine Search** button next to table search bars that opens a Liquid Glass filter popover with multi-select faceted categories, boolean toggles, numeric min/max ranges, date ranges, and dismissible active filter chips.
+
 ### Changed
 - **Unified Explorer-style data tables**: Replaced all list views across **Land Registry**, **Transfers**, **Entitlements**, **Audit History**, and **Admin Console** (Users, R2 Tiles, Shared Pins, Terrain Regions, Sync Runs, and Entitlement Management) with a shared high-performance data table.
-- **Sorting, search, filtering & pagination**: Added single-column type-aware sorting, global search across display fields, faceted category/status filter dropdowns, and consistent pagination across every table.
-- **Multi-select batch toolbar & right-click context menu**: Replaced per-row action buttons with lightweight row checkboxes, top-toolbar batch actions, and an on-demand Liquid Glass right-click context menu with Windows File Explorer selection behavior.
+- **Sorting, search, filtering & pagination**: Added single-column type-aware sorting, global search across display fields, and consistent pagination across every table.
+- **Multi-select batch toolbar & Glisse ContextMenu**: Replaced per-row action buttons with lightweight row checkboxes, top-toolbar batch actions, and Glisse's native spring-animated Liquid Glass right-click/long-press `ContextMenu` with Windows File Explorer selection behavior.
+- **Compact status badges**: Kept table enum/status pills and coordinates on a single crisp line without wrapping.
+- **Mobile navigation**: Removed the bottom mobile tab bar and optimized the slide-over sidebar with safe-area padding, larger touch targets, edge-swipe open/close gestures, and a pending-transfers indicator dot.
 
 ## 2026-12-20
 
