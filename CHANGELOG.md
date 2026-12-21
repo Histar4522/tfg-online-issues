@@ -5,7 +5,7 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 ## 2026-12-21
 
 ### Added
-- **Composable Entitlement Bundles & Entries**: Redesigned entitlements around reusable **Entries** (`command` or `none` marker/badge types) composed into **Bundles** with ordered slots (including duplicate entries), custom default state, and player-assigned **Bundle Instances**.
+- **Composable Entitlement Bundles & Entries**: Redesigned entitlements around reusable **Entries** (`command` or `none` marker/badge types, each with optional per-entry rules, templates, or TypeScript handlers) organized into **Bundles** (supporting duplicate entries, shared default state, and optional bundle-level handlers) and player-assigned **Bundle Instances**.
 - **Declarative Player Display Widgets**: Added live quota percentage bars and sliding-window renewal countdowns to the **Entitlements** page and API, powered by bundle display scripts with cached snapshot fallback.
 - **Structured Denial Feedback**: Players now receive clear, formatted denial reasons in Minecraft chat (such as remaining cooldown or quota exhaustion notices) when an entitlement bundle denies an action.
 - **World Map right-click context menu**: Right-clicking (or long-pressing on touch) anywhere on the World Map opens a Glisse Liquid Glass context menu with **Drop personal pin here**, **Copy coordinates**, **Measure distance from here**, **Zoom in here**, and **Center map here**.
