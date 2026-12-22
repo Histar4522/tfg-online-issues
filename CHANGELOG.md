@@ -8,6 +8,9 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 - **Multi-language support (i18n)**: Added internationalization powered by `i18next` with support for **English** (default), **Español**, **Français**, **日本語**, **한국어**, **简体中文**, and **繁體中文**.
 - **Automatic system language detection & user override**: Automatically detects your system/browser language by default and lets you override it anytime from **Settings → Appearance → Language** or the **Sign In** page, persisting across visits and syncing across open tabs.
 
+### Fixed
+- **Page load errors on Server Chat, Entitlements, Profile, and Admin Console**: Fixed a request-lifecycle bug where shared in-flight server requests could become permanently stuck after an earlier request ended, causing those pages to fail to load.
+
 ## 2026-12-21
 
 ### Added
