@@ -2,6 +2,12 @@
 
 All notable user-facing changes to **TFG Online** are documented in this file.
 
+## 2026-12-22
+
+### Added
+- **Multi-language support (i18n)**: Added internationalization powered by `i18next` with support for **English** (default), **Español**, **Français**, **日本語**, **한국어**, **简体中文**, and **繁體中文**.
+- **Automatic system language detection & user override**: Automatically detects your system/browser language by default and lets you override it anytime from **Settings → Appearance → Language** or the **Sign In** page, persisting across visits and syncing across open tabs.
+
 ## 2026-12-21
 
 ### Added
