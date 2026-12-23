@@ -5,7 +5,7 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 ## 2026-12-23
 
 ### Added
-- **Entitlements Marketplace**: Added a **Marketplace** subpage to **Entitlements** featuring a **Popular Entitlements** card showcase and a searchable **All Entitlements** catalog with public bundle details, owned badges, and customizable action buttons (Hyperlink, Info Modal, Select Modal, Alert, or Copy). Administrators can publish, feature, and configure Marketplace listings from **Admin Console → Entitlements → Marketplace**.
+- **Entitlements Marketplace (`/marketplace`)**: Added a dedicated **Marketplace** page in the sidebar under **Privilege** with **Popular** and **All** subpages, featuring popular entitlement cards, a searchable catalog, owned badges, and customizable action buttons (Hyperlink, Info Modal, Select Modal, Alert, or Copy), while hiding internal technical details. Administrators can publish, feature, and configure Marketplace listings from **Admin Console → Entitlements → Marketplace**.
 
 ### Changed
 - **Entitlements Overview & Details subpages**: Split the **Entitlements** page into **Overview** (default) and **Details** subpages. **Overview** displays active entitlement bundles as concise cards showing remaining uses, expiration date, clickable command chips, and live usage details (cooldowns, rate-limit intervals, and quotas), while **Details** preserves the full searchable, filterable table of all assigned bundles.
