@@ -4,6 +4,9 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 
 ## 2026-12-23
 
+### Changed
+- **Entitlements Overview & Details subpages**: Split the **Entitlements** page into **Overview** (default) and **Details** subpages. **Overview** displays active entitlement bundles as concise cards showing remaining uses, expiration date, clickable command chips, and live usage details (cooldowns, rate-limit intervals, and quotas), while **Details** preserves the full searchable, filterable table of all assigned bundles.
+
 ### Fixed
 - **World Map UI & Land Registry localization**: Localized all World Map interface controls, layer/style panels, search hints, coordinate/measure HUD, feature inspector, territory studio, and the Land Registry (territory list, detail page, and ownership audit history) across all 7 supported languages, while keeping land names and map data in English.
 
