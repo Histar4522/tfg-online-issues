@@ -10,6 +10,9 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 ### Changed
 - **Entitlements Overview & Details subpages**: Split the **Entitlements** page into **Overview** (default) and **Details** subpages. **Overview** displays active entitlement bundles as concise cards showing remaining uses, expiration date, clickable command chips, and live usage details (cooldowns, rate-limit intervals, and quotas), while **Details** preserves the full searchable, filterable table of all assigned bundles.
 
+### Improved
+- **Marketplace & Admin Console polish**: Collapsed multi-button Marketplace actions now display a native `...` menu trigger, the Admin Marketplace editor uses a wider modal with a searchable categorized Lucide icon picker, and client bundle chunking was optimized for faster loading.
+
 ### Fixed
 - **World Map UI & Land Registry localization**: Localized all World Map interface controls, layer/style panels, search hints, coordinate/measure HUD, feature inspector, territory studio, and the Land Registry (territory list, detail page, and ownership audit history) across all 7 supported languages, while keeping land names and map data in English.
 
@@ -19,6 +22,9 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 - **Multi-language support (i18n)**: Added internationalization powered by `i18next` with support for **English** (default), **Español**, **Français**, **日本語**, **한국어**, **简体中文**, and **繁體中文**.
 - **Expanded multi-language page coverage**: Added full 7-locale translations across **Profile** (including the 3D skin viewer), **Transfers**, **Server Chat**, **Entitlements**, and shared data-table controls (search, fine search, pagination, and detail modals).
 - **Automatic system language detection & user override**: Automatically detects your system/browser language by default and lets you override it anytime from **Settings → Appearance → Language** or the **Sign In** page, persisting across visits and syncing across open tabs.
+
+### Improved
+- **Marketplace & Admin Console polish**: Collapsed multi-button Marketplace actions now display a native `...` menu trigger, the Admin Marketplace editor uses a wider modal with a searchable categorized Lucide icon picker, and client bundle chunking was optimized for faster loading.
 
 ### Fixed
 - **i18n UI display fixes**: Fixed clipped accent swatch rings in **Settings**, widened the language switcher and search field for longer translations (Spanish/French) without truncation, ensured live label refresh on language change, and added inline bold Markdown rendering in the **About** changelog.
@@ -54,6 +60,9 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 - **Road labels**: Switched road labels to uppercase with lighter weight (`400`), wider letter spacing, and reduced label density for a cleaner map view.
 - **Default map layers & chat notices**: Updated default map layers (Topographic Background, Custom R2 Tiles, Roadways, Railways, Place Labels, and Official POIs on; Chunk Grid, Territories, Waterways, Airways, and Member Pins off) and set **Server notices** to default to **Minimized**.
 
+### Improved
+- **Marketplace & Admin Console polish**: Collapsed multi-button Marketplace actions now display a native `...` menu trigger, the Admin Marketplace editor uses a wider modal with a searchable categorized Lucide icon picker, and client bundle chunking was optimized for faster loading.
+
 ### Fixed
 - **Mobile/vertical map drawers**: Fixed an issue where opening drawers, sheets, or dialogs on the map page in a vertical viewport froze the site by restoring pointer events on open modal overlays.
 
@@ -68,6 +77,9 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 ### Changed
 - **Server Chat formatting**: Adopted 24-hour timestamps, removed the web-origin badge and username hover tooltips, and separated `<Server>` console messages into user-style grey rows.
 - **Page loading transitions**: Replaced rectangular loading skeletons with smooth fade-out transitions, a brief grace period, a delayed centered activity spinner, and full-page fade-in.
+
+### Improved
+- **Marketplace & Admin Console polish**: Collapsed multi-button Marketplace actions now display a native `...` menu trigger, the Admin Marketplace editor uses a wider modal with a searchable categorized Lucide icon picker, and client bundle chunking was optimized for faster loading.
 
 ### Fixed
 - Resolved an intermittent route-switch `loaderData` error when navigating rapidly between pages.
