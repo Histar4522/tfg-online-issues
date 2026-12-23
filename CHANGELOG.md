@@ -2,6 +2,11 @@
 
 All notable user-facing changes to **TFG Online** are documented in this file.
 
+## 2026-12-23
+
+### Fixed
+- **World Map UI & Land Registry localization**: Localized all World Map interface controls, layer/style panels, search hints, coordinate/measure HUD, feature inspector, territory studio, and the Land Registry (territory list, detail page, and ownership audit history) across all 7 supported languages, while keeping land names and map data in English.
+
 ## 2026-12-22
 
 ### Added
