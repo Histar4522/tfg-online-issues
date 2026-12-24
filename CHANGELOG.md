@@ -2,6 +2,12 @@
 
 All notable user-facing changes to **TFG Online** are documented in this file.
 
+## 2026-12-24
+
+### Added
+- **Automated Control Accounts (Bot Accounts)**: Added non-loginable bot accounts with granular per-service permissions and scoped Bearer API tokens for automating entitlement assignment, external shop backends, and server integrations, manageable from **Admin Console → Bots**.
+- **Activation Codes & Marketplace Checkout Tokens**: Added redeemable activation codes (1–63 characters, supporting any character including emoji, with 12-character auto-generation) and a **Redeem** modal on **Entitlements** for redeeming codes for yourself or another player, plus `{activation-token}` placeholder support on Marketplace buttons for external store integrations.
+
 ## 2026-12-23
 
 ### Added
