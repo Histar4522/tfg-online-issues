@@ -2,6 +2,15 @@
 
 All notable user-facing changes to **TFG Online** are documented in this file.
 
+
+## 2026-12-27
+
+### Added
+- **JoeBank Payments**: Purchase Marketplace entitlements directly with JoeBank (J$), supporting both one-time purchases and recurring subscriptions with automatic entitlement granting and renewal.
+- **Gift Purchases**: One-time purchasable items can be bought as gifts, automatically generating a single-use activation code upon payment completion.
+- **Billing & Subscriptions Tab**: Added a **Billing** tab in Entitlements where players can view their purchase history, copy gift activation codes, verify pending orders, and cancel active subscriptions (keeping access through the end of the current paid period).
+- **Admin Payments Management**: Added a **Payments** tab in the Admin Console for JoeBank connection status, merchant setup, webhook registration/replay, order capture/refunds, and subscription management.
+- **Full Localization**: Added payment, checkout, and billing translations across all 7 supported languages.
 ## 2026-12-24
 
 ### Added
