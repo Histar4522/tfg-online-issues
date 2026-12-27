@@ -11,6 +11,10 @@ All notable user-facing changes to **TFG Online** are documented in this file.
 - **Billing & Subscriptions Tab**: Added a **Billing** tab in Entitlements where players can view their purchase history, copy gift activation codes, verify pending orders, and cancel active subscriptions (keeping access through the end of the current paid period).
 - **Admin Payments Management**: Added a **Payments** tab in the Admin Console for JoeBank connection status, merchant setup, webhook registration/replay, order capture/refunds, and subscription management.
 - **Full Localization**: Added payment, checkout, and billing translations across all 7 supported languages.
+
+### Fixed
+- **Bot creation crash on Select All**: Fixed a crash in the bot creation and edit modal when selecting critical permissions (such as using Select All).
+
 ## 2026-12-24
 
 ### Added
