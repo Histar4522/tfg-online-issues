@@ -3,6 +3,13 @@
 All notable user-facing changes to **TFG Online** are documented in this file.
 
 
+
+## 2026-12-28
+
+### Added
+- **Pay-As-You-Go (PAYG) Plans & Monthly Invoicing**: Enroll in usage-based Marketplace plans via JoeBank billing mandates with no upfront charge, live unbilled usage tracking, monthly spending caps, and automatic monthly invoices.
+- **Invoice Management & Fallback Checkout**: Players can view current-cycle PAYG usage and monthly invoices under **Entitlements → Billing**, pay failed invoices via one-time checkout, or cancel a PAYG plan at any time.
+- **Admin PAYG Controls**: Added a **PAYG & Invoices** tab under **Admin → Payments** to trigger due invoicing, bill enrollments immediately, retry failed charges, and cancel enrollments.
 ## 2026-12-27
 
 ### Added
